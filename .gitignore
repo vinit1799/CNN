@@ -3,6 +3,20 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# datasets
+*.zip
+*.gz
+*.tar
+*.idx*
+MNIST/archive.zip
+
+# models
+*.h5
+
+# large data folders
+MNIST/train*
+MNIST/t10k*
+
 # C extensions
 *.so
 
