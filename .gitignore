@@ -8,6 +8,7 @@ __pycache__/
 *.gz
 *.tar
 *.idx*
+*.csv*
 MNIST/archive.zip
 
 # models
