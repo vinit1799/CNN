@@ -13,6 +13,7 @@ MNIST/archive.zip
 
 # models
 *.h5
+*.keras
 
 # large data folders
 MNIST/train*
